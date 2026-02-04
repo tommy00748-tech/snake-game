@@ -1,0 +1,22 @@
+# 环境变量文件
+.env
+
+# 编辑器和 IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.log
+tmp/
+temp/
+
+# Sensitive files
+*.pem
+*.key
